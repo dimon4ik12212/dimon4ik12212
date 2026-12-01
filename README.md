@@ -16,7 +16,6 @@ Learning **Python**, **HTML**, **CSS**, **Luau** and **Kotlin** for fun :)
 
 #### 💭 Currently thinking about:
 - Switching to Linux for the first time
-- Switching to Zen Browser, Helium or Firefox
 - Actually start making some good programs
 - Drink tea 
 

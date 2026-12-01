@@ -4,7 +4,7 @@
 Learning **Python**, **HTML**, **CSS**, **Luau** and **Kotlin** for fun :)
 
 #### 🛠️My Stack:
-`Python` • `Luau` • `HTML5` • `CSS3` • `Kotlin`
+`Python` • `Luau` • `HTML` • `CSS` • `Kotlin`
 
 
 #### 💻 Laptop Specs & Setup:
